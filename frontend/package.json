@@ -1,0 +1,25 @@
+{
+  "name": "stock-pay-website",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource-variable/anek-devanagari": "^5.3.1",
+    "@fontsource-variable/anek-latin": "^5.3.1",
+    "jsqr": "^1.4.0",
+    "lucide-react": "^1.94.0",
+    "qrcode.react": "^4.2.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^6.3.1",
+    "vite": "^8.4.4"
+  }
+}
